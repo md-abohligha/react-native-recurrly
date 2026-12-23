@@ -14,14 +14,14 @@ export default function App() {
       p-4">go to sign in</Link> 
       <Link href ="/(auth)/sign-up" className="mt-4 rounded bg-primary text-white
       p-4">go to signup</Link> 
-       <Link href = "/supscriptions/spotify">spotify</Link>
+       <Link href = "/subscriptions/spotify">spotify</Link>
        <Link 
        href={{
-           pathname: "/supscriptions/[id]",
+           pathname: "/subscriptions/[id]",
            params: { id : "claud" },
        }}
        >
-        claud max supscription
+        claud max subscription
        </Link>
     </View>
   );

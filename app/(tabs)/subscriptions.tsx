@@ -1,14 +1,14 @@
  import { Text, View } from "react-native";
 //import "./global.css";
  
-const supscriptions =() => {
+const subscriptions =() => {
   return (
     <View>
       <Text>
-        supscriptions
+        subscriptions
       </Text>
       
     </View>
   );
 }
-export default supscriptions 
+export default subscriptions 

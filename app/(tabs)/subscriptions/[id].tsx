@@ -4,15 +4,15 @@ import { Text, View } from "react-native";
 
 //import "./global.css";
  
-const supscriptiondetails =() => {
+const subscriptiondetails =() => {
     const {id} = useGlobalSearchParams <{ id: string }>();
   return (
     <View>
       <Text>
-        supscription details: {id}
+        subscription details: {id}
       </Text>
       <Link href="/">go back</Link>
     </View>
   );
 }
-export default supscriptiondetails
+export default subscriptiondetails
