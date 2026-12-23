@@ -1,5 +1,7 @@
- import { useGlobalSearchParams } from "expo-router";
+ import { Link, useGlobalSearchParams } from "expo-router";
 import { Text, View } from "react-native";
+
+
 //import "./global.css";
  
 const supscriptiondetails =() => {
@@ -9,7 +11,7 @@ const supscriptiondetails =() => {
       <Text>
         supscription details: {id}
       </Text>
-      <link href="/">go back</link>
+      <Link href="/">go back</Link>
     </View>
   );
 }
