@@ -13,15 +13,27 @@
   --color-muted: #64748b;
   --color-border: #e2e8f0;
 
+    --font-sans: sans-regular;
+  --font-sans-light: sans-light;
+  --font-sans-medium: sans-medium;
+  --font-sans-semibold: sans-semibold;
+  --font-sans-bold: sans-bold;
+  --font-sans-extrabold: sans-extrabold;
+
+
   /* ألوان الهوية والأزرار والروابط */
-  --color-primary: #2563eb;
+  /* ألوان الهوية والأزرار والروابط */
+  --color-primary: #081126;
   --color-primary-foreground: #ffffff;
   --color-secondary: #0f172a;
   --color-secondary-foreground: #ffffff;
+
 
   /* ألوان الحالات (نجاح، تحذير، خطأ، معلومات) */
   --color-success: #16a34a;
   --color-warning: #d97706;
   --color-danger: #dc2626;
   --color-info: #0284c7;
+
+  
 }
