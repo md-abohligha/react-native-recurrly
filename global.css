@@ -5,6 +5,7 @@
 @import "nativewind/theme";
 
 @theme {
+  
   /* الألوان الأساسية والخلفيات والنصوص */
   --color-background: #ffffff;
   --color-surface: #f8fafc;
